@@ -1,5 +1,5 @@
 
-available_eggs = 0
+available_eggs = 10
 available_flour = 2
 available_sugar = 3
 
@@ -29,4 +29,7 @@ def make_fried_egg(available_eggs):
         print("Made a fried eggs.Yummy!")
     else:
         print("Could not make a fried egg.Not enough eggs!")
-make_fried_egg(available_eggs)
+    return available_eggs
+
+available_eggs = make_fried_egg(available_eggs)
+check_kitchen_stock()
