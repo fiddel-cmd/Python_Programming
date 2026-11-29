@@ -11,3 +11,4 @@ Created a program that was able to track kitchen inventory and updated the usage
 Gain knowledge in using function and return values.
 
 # Project 4 
+Created a pyhton function that can calculate the final price in a shop after giving a customer a discount on an item purchased.
