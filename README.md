@@ -1,8 +1,13 @@
 # Python_Programming
 
-#Project 1 : Building a Movie Ticket Booking calculator.
+# Project 1 
+ Building a Movie Ticket Booking calculator.
 
-#Project 2:For this project I used conditional statements to determine whether commuting is possible based on the weather, the distance to travel, and the availability of a vehicle.
+# Project 2
+For this project I used conditional statements to determine whether commuting is possible based on the weather, the distance to travel, and the availability of a vehicle.
 
-#project 3 : Created a program that was able to track kitchen inventory and updated the usage in real time 
-gain knowledge in using function and return values.
+# project 3 
+Created a program that was able to track kitchen inventory and updated the usage in real time.
+Gain knowledge in using function and return values.
+
+# Project 4 
