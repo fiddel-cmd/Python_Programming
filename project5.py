@@ -22,5 +22,8 @@ print(encrypted_text)
 
 encrypted_text_2 = 'Pbhentr vf sbhaq va hayvxryl cynprf.'
 decrypt_text = decrypt(encrypted_text_2,13)
+encripted_text_3 = "lxkkIujkIgsv"
+decrypt_text1 = decrypt(encripted_text_3,6)
 print(decrypt_text)
+print(decrypt_text1)
 
