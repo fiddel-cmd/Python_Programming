@@ -15,3 +15,5 @@ Created a pyhton function that can calculate the final price in a shop after giv
 
 # Project 5
  implemented a Caesar cipher, an encryption method that shifts letters in the alphabet to encode messages.
+ # Project 6
+ In project 6 I build an RPG Character
