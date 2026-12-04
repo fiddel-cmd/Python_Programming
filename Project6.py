@@ -25,9 +25,19 @@ def create_character(name,strength,intelligence,charisma):
     elif strength < 1 or intelligence < 1 or charisma < 1:
         return 'All stats should be no less than 1'
     
-    elif strength >= 4 or intelligence >= 4 or charisma >= 4 :
+    elif strength > 4 or intelligence > 4 or charisma > 4 :
         return 'All stats should be no more than 4' 
     
     elif sum((charisma,strength,intelligence)) != 7:
         
         return 'The character should start with 7 points'
+    else:
+        
+        print(
+            f'{name} \n'
+            f'STR  {full_dot * strength}{empty_dot * (10 - strength)}\n'
+            f'INT  {intelligence * full_dot}{(empty_dot *(10 - intelligence))}\n'
+            f'CHA  {charisma *full_dot}{empty_dot * (10 - charisma)}'
+            )
+
+create_character("Fiddel",3,3,1)
