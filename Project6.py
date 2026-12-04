@@ -18,7 +18,11 @@ def create_character(name,strength,intelligence,charisma):
     
     
     elif(not isinstance(strength ,int)
-         or not isinstance(intelligence,int)
-         or not isinstance(charisma,int)):
+        or not isinstance(intelligence,int)
+        or not isinstance(charisma,int)):
         
-       return "All stats should be integers"
+     return "All stats should be integers"
+
+    elif strength < 1 or intelligence < 1 or charisma < 1:
+        return 'All stats should be no less than one'
+ 
