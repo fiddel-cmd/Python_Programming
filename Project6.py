@@ -32,12 +32,11 @@ def create_character(name,strength,intelligence,charisma):
         
         return 'The character should start with 7 points'
     else:
-        
-        print(
-            f'{name} \n'
+        return(
+            f'{name}\n'
             f'STR  {full_dot * strength}{empty_dot * (10 - strength)}\n'
             f'INT  {intelligence * full_dot}{(empty_dot *(10 - intelligence))}\n'
             f'CHA  {charisma *full_dot}{empty_dot * (10 - charisma)}'
             )
 
-create_character("Fiddel",3,3,1)
+print(create_character("ren",4,2,1))
