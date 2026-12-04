@@ -5,3 +5,5 @@ def create_character(name,stats,strength,intelligence):
         return 'The character should have a name'
     elif len(name) > 10 :
         return 'The character name is too long'
+    elif " " in name:
+        return 'The character name should not contain spaces'
