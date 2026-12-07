@@ -17,4 +17,10 @@ messy_name = '  sARaH dAVis  '
 print(f'Original name: {messy_name}')
 
 clean_name = messy_name.strip().title()
-print(clean_name)
+print("Cleaned name: {clean_name}")
+
+messy_email = '  SARAH.DAVIS@COMPANY.COM  '
+clean_email = messy_email.strip().lower()
+
+print(f"Original email: '{messy_email}'")
+print(f"Cleane email: '{clean_email}'")
