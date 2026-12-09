@@ -53,3 +53,6 @@ print(f'Address parts:{address_parts}')
 
 rejoined = ' | '.join(address_parts)
 print(f'Rejoined: {rejoined}')
+
+employee_code = "EMP-2024-SD"
+starts_with_emp = employee_code.startswith('EMP')
