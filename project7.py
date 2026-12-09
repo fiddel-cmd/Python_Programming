@@ -14,42 +14,28 @@ has_com = '.com' in email
 print(f'Has .com: {has_com}')
 
 messy_name = '  sARaH dAVis  '
-print(f'Original name: {messy_name}')
+print(f"Original name: '{messy_name}'")
 
 clean_name = messy_name.strip().title()
-print("Cleaned name: {clean_name}")
+print(f"Cleaned name: '{clean_name}'")
 
 messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 clean_email = messy_email.strip().lower()
-
 print(f"Original email: '{messy_email}'")
-print(f"Cleane email: '{clean_email}'")
+print(f"Cleaned email: '{clean_email}'")
+
 name_badge = clean_name.upper()
-print(f"Name badge: {name_badge}")
+print(f'Name badge: {name_badge}')
+
+job_title = 'sOFTWARE ENGINEER'
+clean_title = job_title.capitalize()
+print(f'Job title: {clean_title}')
 
 at_pos = clean_email.find('@')
-email_user = clean_email[:at_pos]
+email_user  = clean_email[ : at_pos]
 
 print(f"Email: {clean_email}")
-print(f'Username: {email_user}')
+print(f"Username: {email_user}")
 
-#Function to replace all the messy procedural steps of cleaning an email
-def make_clean_email(email):
-    make_clean = email.strip().lower()
-    print()
-    return make_clean
-
-# Function to automate the username creation
-def user_name(email):
-    new_cleaned_email = make_clean_email(email)
-    check_pos = new_cleaned_email.find('@')
-    return new_cleaned_email[:check_pos]
-  
-
-    
-clean_email_result = make_clean_email(messy_email)
-print(f"Email: {clean_email_result}")
-
-
-func_user_name =  user_name(email)
-print(f"User name :{func_user_name}")
+dispaly_name = email_user.replace('.'," ").title()
+print(f"Display_name: {dispaly_name}")
