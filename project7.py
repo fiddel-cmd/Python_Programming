@@ -68,3 +68,5 @@ print(f'Badge is uppercase: {badge_is_upper}' )
 
 email_is_lower = clean_email.islower()
 print(f'Email is lowercase: {email_is_lower}')
+dot_count =clean_email.count('.')
+dashed_count = employee_code.count('-')
