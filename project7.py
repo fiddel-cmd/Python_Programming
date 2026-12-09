@@ -56,4 +56,12 @@ print(f'Rejoined: {rejoined}')
 
 employee_code = "EMP-2024-SD"
 starts_with_emp = employee_code.startswith('EMP')   
-emds_with_com = clean_email.endswith('.com')
+ends_with_com = clean_email.endswith('.com')
+
+print(f'Code: {employee_code}')
+print(f'Starts with EMP: {starts_with_emp}')
+print(f'clean email: {clean_email}')
+print(f'Ends with .com: {ends_with_com}')
+
+badge_is_upper = name_badge.isupper()
+print(f'Badge is uppercase: {badge_is_upper}' )
