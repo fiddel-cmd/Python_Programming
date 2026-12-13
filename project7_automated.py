@@ -13,3 +13,10 @@ def username(email):
     username = email[:at_pos]
     return username
 print(username(email))
+
+#Automate the dispay name function
+def display_name():
+    display_name = username(email)
+    display_name = display_name.replace('.',' ').title()
+    return display_name
+print(display_name())
