@@ -20,3 +20,6 @@ Created a pyhton function that can calculate the final price in a shop after giv
  # Project 7 
  Build an Employee Profile Generator
  Built in function learned(find ,lower ,upper,title,replace and in)
+ # Project 7 Automated 
+ using the knowledge I learned in function I automated project which to me looked so procedural and needed automation due to repeating of same concept in the same project.
+ 
