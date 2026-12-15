@@ -7,8 +7,11 @@ def clean_name(messy_name):
 print(clean_name(messy_name))
 
 #Automate the assign username logic
-email = 'alice.johnson@company.com'
+email = 'alice.johnson@company.org'
 def username(email):
+    if '@' not in email or '.org' and'.gmail' not in email:
+        return 'Invalid email'
+    
     at_pos = email.find("@")
     username = email[:at_pos]
     return username
