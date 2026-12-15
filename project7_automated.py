@@ -1,6 +1,6 @@
 # Global variables
 messy_name = '  sARaH dAVis  '
-email = 'alice.johnson@company.com'
+email = 'company.org@'
 
 # Automate the cleaning name logic
 def clean_name(name):
@@ -21,9 +21,12 @@ def extract_username(email):
 #Automate the dispay name function
 
 def display_name(email):
-    extracted_name = extract_username(email)
-    extracted_name = extracted_name.replace('.',' ').title()
-    return extracted_name
+    name = extract_username(email)
+    if name =="Invalid email":
+        return name
+    displayed_name = name.replace('.',',').title()
+    return displayed_name
+
 
 
 def call():
