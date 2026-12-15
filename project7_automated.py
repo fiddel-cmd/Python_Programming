@@ -1,17 +1,20 @@
-# Automate the cleaning name logic
+# Global variables
 messy_name = '  sARaH dAVis  '
+email = 'alice.johnson@company.com'
 
+# Automate the cleaning name logic
 def clean_name(name):
     cleaned_name =  name.strip().title()
     return cleaned_name
 
-
 #Automate the assign username logic
-email = 'alice.johnson@company.org'
 def extract_username(email):
-    if '@' not in email:
+    at_pos = email.find('@')
+    if at_pos == -1 or at_pos == 0:
         return 'Invalid email'
-    at_pos = email.find("@")
+    if at_pos == len(email)-1:
+        return 'Invalid email'
+    
     username = email[:at_pos]
     return username
 
