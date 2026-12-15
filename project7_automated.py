@@ -17,17 +17,17 @@ print(username(email))
 #Automate the dispay name function
 
 def display_name(email):
-    display_name = username(email)
-    display_name = display_name.replace('.',' ').title()
-    return display_name
+    name = username(email)
+    name = name.replace('.',' ').title()
+    return name
 print(display_name(email))
 
 def call():
     clean_named = clean_name(messy_name)
     print(F'Cleaned name :{clean_named}')
     
-    displayed_name = display_name(email)
-    print(F'Displayed name:{displayed_name}')
+    name = display_name(email)
+    print(F'Displayed name:{name}')
     
     user_name = username(email)
     print(F'Username :{user_name}')
