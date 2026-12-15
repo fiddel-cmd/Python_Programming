@@ -1,9 +1,10 @@
 # Automate the cleaning name logic
 messy_name = '  sARaH dAVis  '
 
-def clean_name(messy_name):
-    cleaned_name = messy_name.strip().title()
+def clean_name(name):
+    cleaned_name =  name.strip().title()
     return cleaned_name
+
 
 #Automate the assign username logic
 email = 'alice.johnson@company.org'
