@@ -30,3 +30,14 @@ name ,age,*rest = developer
 print(name)
 print(age)
 print(rest)
+
+# List slicing 
+number = [1,2,3,4,5,6,]
+result3 = number[1:5]
+print(result3)
+
+#if you want only even nmber in the list
+print(number[1::2])
+
+# if you need prime numbers
+print(number[0::2])
