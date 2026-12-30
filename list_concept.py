@@ -1,11 +1,32 @@
+#List declaration - method 1
+developer = ['Fiddel',20,'Python']
+
+# method 2 of creatind a list
 name =  'Fiddel'
 result = list(name)
 print(result)
+
+# To find how many values are in the list
 result2  =  len(name)
 print(result2)
+
+#Using indexing to add a new element in the list.
 List = ['Hello','World','!']
 List[-1] = '@Fiddel'
+
+# del function used to delete an element in the list
 del List[-1]
+
+# in function to check if their in an element which you want in the list.
 check = 'Hello' in List
 print(check)
 print(List)
+
+#List inside another list
+developer = ['Fiddel',20,['Pyhton','java','bash']]
+
+#Unpacking a list inside a list
+name ,age,*rest = developer
+print(name)
+print(age)
+print(rest)
