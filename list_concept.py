@@ -43,6 +43,11 @@ print(number[1::2])
 print(number[0::2])
 
 #Methods used in list
-# Append - used to add element in a list
-number.append(4)
+# Append - used to add element at the end of the list.
+number.append(6)
+print(number)
+
+#Append can also be used to add another list on an existing list.
+new_number = [7,8,9,10]
+number.append(new_number)
 print(number)
