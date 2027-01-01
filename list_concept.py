@@ -51,3 +51,7 @@ print(number)
 new_number = [7,8,9,10]
 number.append(new_number)
 print(number)
+
+# Extend method can be used to add mutiple element at the end of an exsting element.
+number.extend(new_number)
+print(number)
