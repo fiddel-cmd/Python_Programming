@@ -94,3 +94,8 @@ print(sorted_number)
 #reverse method - used to turn a list upside down 
 num.reverse()
 print(num)
+
+#index method -  used to check an element in a list is at what index
+animals = ['Lion','Eagel','Bear','Tiger']
+result4 = animals.index('Bear')
+print(result4)
