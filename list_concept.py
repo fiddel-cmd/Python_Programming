@@ -67,3 +67,7 @@ print(student_name)
 #Takes the parameter as the element you wanted to remove
 student_name.remove('Linus')
 print(student_name)
+
+#pop method - used to remove an element at a specific point
+student_name.pop(0)
+print(student_name)
