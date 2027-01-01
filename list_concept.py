@@ -55,3 +55,10 @@ print(number)
 # Extend method can be used to add mutiple element at the end of an exsting element.
 number.extend(new_number)
 print(number)
+
+# insert method - used to insert an element at a specific section.
+# take two parameter x - the position and y - the element to insert
+#insert(x,y)
+student_name = ['Fiddel','Linus','Daisy']
+student_name.insert(1,"Omondi")
+print(student_name) 
