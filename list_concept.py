@@ -90,3 +90,7 @@ print(alp)
 #sorted method - act the same as sort but generate a new list rather modifing the original list
 sorted_number = sorted(num)
 print(sorted_number)
+
+#reverse method - used to turn a list upside down 
+num.reverse()
+print(num)
