@@ -62,3 +62,8 @@ print(number)
 student_name = ['Fiddel','Linus','Daisy']
 student_name.insert(1,"Omondi")
 print(student_name) 
+
+#Remove method - remove an element from a list.
+#Takes the parameter as the element you wanted to remove
+student_name.remove('Linus')
+print(student_name)
