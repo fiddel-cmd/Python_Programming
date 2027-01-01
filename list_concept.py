@@ -41,3 +41,8 @@ print(number[1::2])
 
 # if you need prime numbers
 print(number[0::2])
+
+#Methods used in list
+# Append - used to add element in a list
+number.append(4)
+print(number)
