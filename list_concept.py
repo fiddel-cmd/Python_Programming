@@ -71,3 +71,10 @@ print(student_name)
 #pop method - used to remove an element at a specific point
 student_name.pop(0)
 print(student_name)
+
+#Note: remove use the element inside the list while pop uses index.
+# for pop if you do provide an index the lst element is removed.
+
+#clear method - used for clearing a list
+student_name.clear()
+print(student_name)
