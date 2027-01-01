@@ -78,3 +78,11 @@ print(student_name)
 #clear method - used for clearing a list
 student_name.clear()
 print(student_name)
+
+# sort method is used to arrange a list.
+num = [2,6,7,3,5,1,4]
+alp = ['c','b','d','a']
+alp.sort()
+num.sort()
+print(num)
+print(alp)
